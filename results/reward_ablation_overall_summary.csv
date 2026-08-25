@@ -1,0 +1,4 @@
+Variant,Cases,FirstStepAccuracy,CollisionRate,MeanInvalidCount,MeanShieldCount,MeanSpeed,StdSpeedAcrossCases,MeanWithinEpisodeSpeedSD,OvertakeSuccessRate
+BASIC,500,80.0,0.0,0.776,2.71,25.5745,1.7927,1.1214,100.0
+FULL,500,80.0,0.0,0.738,0.0,25.6179,1.7488,1.2488,100.0
+SAFETY_AWARE,500,80.0,0.0,1.888,0.022,25.7236,1.6404,1.3191,100.0

@@ -1,0 +1,4 @@
+Variant,count,sum,mean,CollisionRatePercent
+BASIC,500,0,0.0,0.0
+FULL,500,0,0.0,0.0
+SAFETY_AWARE,500,0,0.0,0.0

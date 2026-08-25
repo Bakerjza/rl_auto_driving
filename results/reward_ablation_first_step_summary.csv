@@ -1,0 +1,4 @@
+Variant,count,mean,sum,AccuracyPercent
+BASIC,500,0.8,400,80.0
+FULL,500,0.8,400,80.0
+SAFETY_AWARE,500,0.8,400,80.0

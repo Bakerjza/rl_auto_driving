@@ -1,0 +1,3 @@
+,Cases,FirstStepAccuracy,CollisionRate,MeanInvalidCount,MeanShieldCount,MeanReturn,StdReturn,MeanSpeed,StdSpeed,OvertakeSuccessRate
+Raw_V2_100K,500.0,100.0,0.0,1.278,0.01,24.6181,4.8634,24.1462,2.4365,100.0
+Hybrid_V2_100K,500.0,100.0,0.0,1.092,0.542,26.7644,4.341,25.6998,1.5882,100.0
